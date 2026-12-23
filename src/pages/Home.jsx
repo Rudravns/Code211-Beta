@@ -1,22 +1,23 @@
+import InteractiveBackground from '../components/InteractiveBackground.jsx'
 import Navbar from '../components/Navbar.jsx'
 import Hero from '../sections/Hero.jsx'
 import About from '../sections/About.jsx'
 import EventInfo from '../sections/EventInfo.jsx'
-import Timeline from '../sections/Timeline.jsx'
-import FAQ from '../sections/FAQ.jsx'
 import Contact from '../sections/Contact.jsx'
 import Footer from '../components/Footer.jsx'
 
 function Home() {
   return (
     <>
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
+      <InteractiveBackground />
       <Navbar />
-      <main>
+      <main id="main-content">
         <Hero />
         <About />
         <EventInfo />
-        <Timeline />
-        <FAQ />
         <Contact />
       </main>
       <Footer />
@@ -25,4 +26,3 @@ function Home() {
 }
 
 export default Home
-
